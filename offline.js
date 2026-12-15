@@ -1,4 +1,4 @@
-const cacheName='relative-web-4203c139e9f7391a';
+const cacheName='relative-web-e24d428ec7b45095';
 const core=['./','index.html','start.js','godot.js','build.json','city.jpg','credits.txt'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheName);
